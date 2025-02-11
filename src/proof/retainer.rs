@@ -1,7 +1,6 @@
 use crate::{proof::ProofNodes, Nibbles};
 use alloy_primitives::Bytes;
 
-#[allow(unused_imports)]
 use alloc::vec::Vec;
 
 /// Proof retainer is used to store proofs during merkle trie construction.
